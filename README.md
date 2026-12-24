@@ -21,8 +21,8 @@ The full review, with its sources, is in the Notes tab.
 | S&P 500 | MES and NES futures | 34% |
 | Developed ex-US | EXUS | 7% |
 | Emerging markets ex China | EXCH | 9% |
-| World momentum | IWMO | 25% |
-| Global small-cap value | AVGS | 25% |
+| Developed momentum | IWMO | 25% |
+| Developed small-cap value | AVGS | 25% |
 | Trend | DBMF | 24% |
 | Gold | 1OZ futures | 6% |
 | **Total exposure** | | **130%** |
