@@ -1,6 +1,6 @@
 # capital-efficient-portfolio-builder
 
-An Excel model for running a capital-efficient portfolio at Interactive Brokers, using CME micro futures and UCITS ETFs. It turns NAV, holdings and prices into target positions, collateral needs, trades and a single status.
+An Excel model for a capital-efficient portfolio that approximates world equities at market weight, in steps as fine as possible for a small account. It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
 
 ## Research notes
 
