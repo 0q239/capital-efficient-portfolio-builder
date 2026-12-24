@@ -1,6 +1,6 @@
 # capital-efficient-portfolio-builder
 
-An Excel model for a capital-efficient portfolio that approximates world equities at market weight, in steps as fine as possible for a small account. It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
+An Excel model for a capital-efficient portfolio that approximates world equities at market weight, in steps as fine as possible for a small account (from about US$40,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
 
 ## Research notes
 
@@ -14,13 +14,20 @@ The full review, with its sources, is in the Notes tab.
 - **Leverage:** half Kelly comes to about 0.85x on current forecasts, so 100% equity is about right.
 - **Expected edge:** about 0.65% a year, against 3.9–4.9% tracking error. It can easily trail for five years.
 
-## Structure
+## Example allocation
 
-| Block | Holdings |
-|---|---|
-| Equity, 100% by default | Market sleeve 50% (MES/NES or MXUS, EXUS, EXCH), IWMO 25%, AVGS 25% |
-| Stack, 30% | DBMF trend 24%, gold 6% (1OZ futures or IGLN). Optional: CATB, CRRY, DTLA |
-| Collateral | Cash for margin and a buffer, the surplus in ERNA |
+| Exposure | Held through | Weight |
+|---|---|---|
+| S&P 500 | MES and NES futures | 34% |
+| Developed ex-US | EXUS | 7% |
+| Emerging markets ex China | EXCH | 9% |
+| World momentum | IWMO | 25% |
+| Global small-cap value | AVGS | 25% |
+| Trend | DBMF | 24% |
+| Gold | 1OZ futures | 6% |
+| **Total exposure** | | **130%** |
+
+Default weights on 31 August 2026 market data. Capital not invested in funds covers futures margin, held as cash and ERNA.
 
 ## How it works
 
