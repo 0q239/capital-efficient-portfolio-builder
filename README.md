@@ -1,6 +1,6 @@
 # capital-efficient-portfolio-builder
 
-An Excel model for a capital-efficient portfolio that approximates world equities at market weight, in steps as fine as possible for a small account (from about US$40,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
+An Excel model for a capital-efficient, factor-tilted portfolio that holds world equities ex China at market weight by region, in steps as fine as possible for a small account (from about US$42,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
 
 ## Research notes
 
