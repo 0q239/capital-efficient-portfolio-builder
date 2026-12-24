@@ -4,7 +4,7 @@ An Excel model for a capital-efficient, factor-tilted portfolio that holds world
 
 ## Research notes
 
-The aim is to earn risk premiums, and behavioural mispricings that may persist. Neither is free or certain. The full review, with its sources, is in the Notes tab.
+The aim is more return than the market, from extra risk or mispricing that may persist, at roughly the market's beta. Neither source is free or certain. The full review, with its sources, is in the Notes tab.
 
 - **Passive core:** active managers as a group earn the market return before fees (Fama & French, 2010).
 - **Factors:** momentum and small value have long records, but less is expected to survive publication and costs: about 0.15–0.85% and 0.25–0.9% a year per sleeve.
