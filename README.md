@@ -2,6 +2,8 @@
 
 An Excel model for a capital-efficient, factor-tilted portfolio that holds world equities ex China at market weight by region, in steps as fine as possible for a small account (from about US$42,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs, turning NAV, holdings and prices into target positions, collateral needs, trades and a single status.
 
+**The problem:** capital-efficient funds are severely limited, so cheap retail leverage is relatively inaccessible. **The solution:** the model builds it with futures, enabling a constrained MPT approach that levers a diversified mix instead of funding diversifiers out of equities.
+
 ## Research notes
 
 The aim is more return than the market, from extra risk or mispricing that may persist, at roughly the market's beta. Neither source is free or certain. The full review, with its sources, is in the Notes tab.
