@@ -1,6 +1,6 @@
 # capital-efficient-portfolio-builder
 
-An Excel model for a capital-efficient, factor-tilted portfolio that holds world equities ex China at market weight by region, in steps as fine as possible for a small account (from about US$42,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs.
+An Excel model for a capital-efficient, factor-tilted portfolio that holds world equities ex-China at market weight by region, in steps as fine as possible for a small account (from about US$42,000). It runs at Interactive Brokers with CME micro and nano futures and UCITS ETFs.
 
 **The problem:** capital-efficient funds are severely limited, so cheap retail leverage is relatively inaccessible. **The solution:** the model builds it with futures and handles the sizing and checks, enabling a constrained MPT approach that levers a diversified mix instead of funding diversifiers out of equities.
 
@@ -22,7 +22,7 @@ The aim is more return than the market, from extra risk or mispricing that may p
 |---|---|---|
 | S&P 500 | MES and NES futures | 34% |
 | Developed ex-US | EXUS | 7% |
-| Emerging markets ex China | EXCH | 9% |
+| Emerging markets ex-China | EXCH | 9% |
 | Developed momentum | IWMO | 25% |
 | Developed small-cap value | AVGS | 25% |
 | Trend | DBMF | 24% |
