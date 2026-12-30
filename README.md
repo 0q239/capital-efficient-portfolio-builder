@@ -52,7 +52,7 @@ Default weights on 31 August 2026 market data. Capital not invested in funds cov
 | Testfolio | Current target mapped to testfol.io, for backtests and factor regressions |
 | AI Settings, Log | Rules for an AI agent to run a check, and a record of each run |
 | README | Operating steps |
-| Notes | Evidence, design choices, limitations and Hong Kong personal finance |
+| Notes | Evidence, design choices, limitations, Hong Kong personal finance and retirement |
 
 ## Use
 
@@ -60,4 +60,4 @@ Requires Excel 365 and an IBKR margin account with futures permission. Read the 
 
 Futures are leveraged, and IBKR can liquidate positions without a margin call if collateral runs short.
 
-No longer updated (Nov 2026). Personal tool, not financial advice. MIT licence.
+The futures setup is no longer updated (Nov 2026). Personal tool, not financial advice. MIT licence.
